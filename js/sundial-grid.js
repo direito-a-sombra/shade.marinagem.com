@@ -147,7 +147,7 @@ function findClosestIdx(vals, val) {
   return minIdx;
 }
 
-const [HHMIN, HHMAX] = [6, 17];
+const [HHMIN, HHMAX] = [5, 22];
 const [MMIN, MMAX] = [1, 12];
 const [STEPMIN, STEPMAX] = [1, 12];
 const [PMIN, PMAX] = [0.0, 1.0];
