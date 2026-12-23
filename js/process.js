@@ -1,6 +1,6 @@
 ---
 ---
-const SUBTITLES_URL = "{{ 'assets/data/process_subtitles.json' | relative_url }}";
+const SUBTITLES_URL = "{{ 'assets/data/process_subtitles_en.json' | relative_url }}";
 
 const images = [];
 
