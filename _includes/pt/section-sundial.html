@@ -4,22 +4,23 @@
   <div class="sub-section">
     <div class="sub-section-text">
       <p>
-        Shade is a primordial infrastructure needed in many cities, but has it become a forgotten system?
+        A sombra é infraestrutura primordial, mas será que ela se tornou um sistema esquecido?
       </p>
 
       <p>
-        This publication is part of an artistic and scientific research on shade accessibility in the city
-        of Fortaleza, in the north of Brazil. Before targeting shade, it is important to understand solar
-        incidence, which varies by geolocation and time. Fortaleza receives sunlight year-round, with a tropical
-        climate and minimal temperature fluctuations, barely experiencing distinct seasons, presenting a particular
-        solar calendar.
+        Esta publicação é o resultado de um pesquisa artística e científica sobre o acesso à sombra na
+        cidade de Fortaleza, no Ceará. Para entender a sombra, precisamos entender como a incidência
+        solar varia conforme a geolocalização e o horário. Fortaleza é banhada pelo sol o ano inteiro,
+        com clima tropical e variações mínimas de temperatura, quase sem estações definidas, o que
+        resulta em um calendário solar particular.
       </p>
 
       <p>
-        As a starting point, we created a digital sundial for Fortaleza to investigate how solar incidence can
-        shape a city.  Feel free to use the digital tool, alternating the day of the year, the time of the day,
-        and the pole height to understand how solar incidence can vary.  The yellow line represents the sun
-        incidence, while the red indicates the pole shadow.
+        Como ponto de partida, criamos um relógio de sol digital para Fortaleza, investigando como a
+        incidência solar desenha uma cidade. Fique à vontade para usar a ferramenta abaixo, alternando
+        datas, horas e altura do poste, entendendo as possíveis variações. A linha amarela representa
+        o ângulo em que o sol atinge o poste em determinado momento,  enquanto a linha vermelha indica
+        a sombra projetada deste mesmo poste.
       </p>
     </div>
 
@@ -34,17 +35,17 @@
     <div class="sundial-view">
       <div class="sundial-menu">
         <div class="field">
-          <label for="sundial-3d-date">Date</label>
+          <label for="sundial-3d-date">Data</label>
           <input id="sundial-3d-date" type="date" />
         </div>
 
         <div class="field">
-          <label for="sundial-3d-time">Time</label>
+          <label for="sundial-3d-time">Horário</label>
           <input id="sundial-3d-time" type="time" step="60" value="08:00" />
         </div>
 
         <div class="field">
-          <label for="sundial-3d-pole">Pole Length (m)</label>
+          <label for="sundial-3d-pole">Poste (metros)</label>
           <input id="sundial-3d-pole" type="number" step="0.1" value="1.0" />
         </div>
       </div>
@@ -58,16 +59,18 @@
   <div class="sub-section">
     <div class="sub-section-text full">
       <p>
-        But what if, in urban planning, we consider equal amounts of sun and shadows? Based on that question,
-        after the digital sundial, another system (with a lot of math!) was created to planify and calculate the
-        angles of solar incidence for a fixed look height facing south. The main goal was, after these
-        calculations, to create a square divided into equal parts of light and dark, a perfect equilibrium,
-        a kind of yin-yang, to be later transformed into speculative data-paintings.
+        Mas e se o planejamento urbano fosse desenhado considerando as áreas de sol e sombra em uma
+        cidade? A partir dessa pergunta e do desenvolvimento do relógio de sol digital, criamos um
+        outro sistema para planificar e calcular os ângulos de incidência solar, sempre olhando para
+        o sul, com uma altura fixa. O objetivo era criar um quadrado dividido em partes iguais de
+        claro e escuro que reproduzisse esses ângulos solares.  Um equilíbrio perfeito, mesma
+        quantidade de sol e sombra, uma espécie de yin-yang, para depois ser transformado em pinturas
+        de dados especulativos.
       </p>
 
       <p>
-        Interact with the tool below to create your own <em>Spatial Shadow Calendar</em>.
-        The default city is Fortaleza, but feel free to change it.
+        Interaja com a ferramenta abaixo para criar o seu próprio Calendário Espacial de Sombras.
+        Fique à vontade para trocar de cidade, horas e cores.
       </p>
     </div>
   </div>
@@ -76,49 +79,49 @@
     <div class="sundial-view">
       <div class="sundial-menu">
         <div class="field">
-          <label for="sundial-grid-city">City</label>
+          <label for="sundial-grid-city">Cidade</label>
           <input id="sundial-grid-city" type="text" value="Fortaleza"/>
         </div>
       </div>
       <div class="sundial-menu">
         <div class="field">
-          <label for="sundial-grid-month-min">Months (min, max, step)</label>
+          <label for="sundial-grid-month-min">Meses (min, max, passo)</label>
           <input id="sundial-grid-month-min" type="number" value="1" step="1" min="1" max="12" />
           <input id="sundial-grid-month-max" type="number" value="12" step="1" min="1" max="12" />
           <input id="sundial-grid-month-step" type="number" value="1" step="1" min="1" max="12" />
         </div>
 
         <div class="field">
-          <label for="sundial-grid-hour-min">Hours (min, max, step)</label>
+          <label for="sundial-grid-hour-min">Horas (min, max, passo)</label>
           <input id="sundial-grid-hour-min" type="number" value="6" step="1" min="5" max="22" />
           <input id="sundial-grid-hour-max" type="number" value="17" step="1" min="5" max="22" />
           <input id="sundial-grid-hour-step" type="number" value="1" step="1" min="1" max="12" />
         </div>
 
         <div class="field">
-          <label for="psel-min">Pole Variation (min, max)</label>
+          <label for="psel-min">Poste (min, max)</label>
           <input id="psel-min" type="number" value="0.5" step="0.01" min="0.0" max="1.0" />
           <input id="psel-max" type="number" value="0.5" step="0.01" min="0.0" max="1.0" />
         </div>
 
         <div class="field">
-          <label class="hide" for="sundial-grid-pole">Pole Length (m)</label>
+          <label class="hide" for="sundial-grid-pole">Poste (metros)</label>
           <input class="hide" id="sundial-grid-pole" type="number" value="1.0" step="0.1" min="0.1" />
 
-          <label for="a_bar">Light/Shade Ratio</label>
+          <label for="a_bar">Proporção Luz/Sombra</label>
           <input id="a_bar" type="number" value="0.5" step="0.1" min="0.1" max="0.9" />
         </div>
 
         <div class="field">
-          <label for="l_color">Light</label>
+          <label for="l_color">Luz</label>
           <input id="l_color" type="color" value="#ffffff" />
 
-          <label for="s_color">Shade</label>
+          <label for="s_color">Sombra</label>
           <input id="s_color" type="color" value="#444444" />
         </div>
 
         <div class="field">
-          <button id="sundial-grid-update-button">Update</button>
+          <button id="sundial-grid-update-button">Atualizar</button>
         </div>
       </div>
 

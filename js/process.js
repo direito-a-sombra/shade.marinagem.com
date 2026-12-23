@@ -1,6 +1,8 @@
 ---
 ---
-const SUBTITLES_URL = "{{ 'assets/data/process_subtitles_en.json' | relative_url }}";
+
+const LANG = window.location.href.toLowerCase().includes("/pt") ? "pt" : "en";
+const SUBTITLES_URL = "{{ 'assets/data/process_subtitles_LANG.json' | relative_url }}".replace("LANG", LANG);
 
 const images = [];
 

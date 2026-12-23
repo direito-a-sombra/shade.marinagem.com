@@ -131,6 +131,11 @@ body.slider-body {
   padding: 0;
   cursor: pointer;
   font: inherit;
+
+  .black-text {
+    font-weight: 600;
+    color: var(--color-text);
+  }
 }
 
 .text-nav .highlight:focus-visible {
