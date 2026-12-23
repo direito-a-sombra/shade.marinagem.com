@@ -1,7 +1,12 @@
 ---
 ---
 
-const LANG = window.location.href.toLowerCase().includes("/pt") ? "pt" : "en";
+const isPt = (
+  window.location.href.toLowerCase().includes("/pt") ||
+  window.location.href.toLowerCase().includes("sombra.marinagem.com")
+);
+
+const LANG = isPt ? "pt" : "en";
 const SUBTITLES_URL = "{{ 'assets/data/process_subtitles_LANG.json' | relative_url }}".replace("LANG", LANG);
 
 const images = [];
